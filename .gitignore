@@ -1,0 +1,51 @@
+# 🔐 Environment variables
+
+.env
+
+# 🐍 Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Virtual Environment
+
+venv/
+env/
+.venv/
+
+# 📁 Local cloned repos (important)
+
+repos/
+
+# 🧠 FAISS / vector DB files
+
+*.faiss
+*.pkl
+
+# 🧾 Logs
+
+*.log
+
+# 🧪 Jupyter (if used)
+
+.ipynb_checkpoints/
+
+# 🖥️ OS files
+
+.DS_Store
+Thumbs.db
+
+# 🧰 IDE files
+
+.vscode/
+.idea/
+
+# 📊 Streamlit cache
+
+.streamlit/
+
+# 🔒 Secrets
+
+*.key
